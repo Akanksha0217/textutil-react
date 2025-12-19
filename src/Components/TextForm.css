@@ -1,0 +1,106 @@
+/* Page background */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* Main Card */
+.TextEnter {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Heading */
+.TextEnter h1 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+/* Textarea */
+.TextEnter textarea {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 14px;
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+}
+
+/* Focus effect */
+.TextEnter textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.5);
+}
+
+/* Buttons container */
+.TextEnter div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-top: 25px;
+}
+
+/* Buttons */
+.TextEnter button {
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+/* Button colors */
+.TextEnter .btn-success {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  color: #000;
+}
+
+.TextEnter .btn-danger {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: #fff;
+}
+
+/* Hover animation */
+.TextEnter button:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Summary section */
+.container h1 {
+  color: #ffffff;
+  margin-top: 40px;
+  text-align: center;
+}
+
+/* Summary cards */
+.container p {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 12px 18px;
+  border-radius: 14px;
+  color: #ffffff;
+  margin-bottom: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Preview special */
+.container p:last-child {
+  background: rgba(0, 0, 0, 0.3);
+  font-style: italic;
+  border-left: 4px solid #43e97b;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .TextEnter h1 {
+    font-size: 24px;
+  }
+}
