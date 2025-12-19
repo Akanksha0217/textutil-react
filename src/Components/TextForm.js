@@ -13,7 +13,7 @@ const TextForm = (props) => {
   const handleLowerclick=()=>{
     let newText=text.toLowerCase()
     setText(newText)
-     props.showAlter("Convert to Lowwer Case","success")
+     props.showAlter("Convert to Lower Case","success")
   }
 
    const handleCapitakclick = () => {
