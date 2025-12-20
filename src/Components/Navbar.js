@@ -19,9 +19,12 @@ const Navbar = (props) => {
         <li className="nav-item">
           <Link className="nav-link" to="/About">About</Link>
         </li>
-        
       
       </ul>
+      <form class="form-inline my-2 my-lg-0">
+       <Link to="/Login" class="btn btn-outline-success my-1 mx-2 my-sm-0" type="submit">Login</Link>
+      <Link to="/SignUp" class="btn btn-outline-success my-1 my-sm-0" type="submit">Sign Up</Link>
+    </form>
       
       
     </div>
